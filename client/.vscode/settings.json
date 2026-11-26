@@ -3,5 +3,8 @@
   "editor.codeActionsOnSave": {
     "source.fixAll": "explicit"
   },
-  "dart.flutterTestAdditionalArgs": ["--platform chrome"]
+  "dart.flutterTestAdditionalArgs": [
+    "--platform chrome"
+  ],
+  "python.terminal.useEnvFile": true
 }
